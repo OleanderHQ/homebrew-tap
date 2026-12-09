@@ -1,8 +1,8 @@
 class OleanderCli < Formula
   desc "Oleander CLI"
   homepage "https://oleander.dev"
-  url "https://oleander-cli-releases.s3.amazonaws.com/oleander-cli-oleander-cli-v0.42.0.tar.gz"
-  sha256 "1d7fe7afb1ee4249811c7a3de526dbc80d329ff8672dee415e80220a13fc1ac4"
+  url "https://oleander-cli-releases.s3.amazonaws.com/oleander-cli-oleander-cli-v0.43.0.tar.gz"
+  sha256 "4211a9d3bbf043a2b7d3fd5f1434340b0d7dc16a79137ba891bcf46a9389fc5d"
   license "LicenseRef-OleanderHQ-Proprietary"
 
   depends_on "node"
